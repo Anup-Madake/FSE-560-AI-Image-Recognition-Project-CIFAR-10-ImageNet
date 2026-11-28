@@ -1,0 +1,5 @@
+model,test_accuracy_percent,total_prediction_seconds,average_ms_per_image,test_images,input_shape,output_shape
+CNN_original,14.93,0.8429,0.0843,10000,"(None, 32, 32, 3)","(None, 10)"
+CNN_retrained,70.08,0.5688,0.0569,10000,"(None, 32, 32, 3)","(None, 10)"
+DenseNet121_original,71.96,6.5102,0.651,10000,"(None, 32, 32, 3)","(None, 10)"
+CNN_improved,76.2,0.9142,0.0914,10000,"(None, 32, 32, 3)","(None, 10)"
